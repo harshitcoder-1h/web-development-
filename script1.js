@@ -140,4 +140,3 @@ alert("Welcome to Hostel 'c.v. raman' room no.324")
 //     console.log("Current Value:", event.target.value);
 // });
 // 11. KEY PRESS
-// console.log("abc")
