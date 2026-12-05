@@ -1,4 +1,4 @@
-// alert("Welcome to Hostel 'c.v. raman' room no.324")
+alert("Welcome to Hostel 'c.v. raman' room no.324")
 // var, let, const = these are for making variables
 
 // {
@@ -140,4 +140,4 @@
 //     console.log("Current Value:", event.target.value);
 // });
 // 11. KEY PRESS
-console.log("abc")
+// console.log("abc")
